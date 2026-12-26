@@ -35,7 +35,7 @@ Each release requires accepted tasks, passing tests, updated README/CHANGELOG/RO
 
 ### P0-1 — Verify and freeze v0.1.0 baseline (0.1.x)
 
-**Status:** COMPLETE — REVIEW PENDING\
+**Status:** COMPLETE — REVIEW PENDING  
 **Dependency:** None  
 **Scope:** Verification only; do not modify production code. Identify defects for P0-2.  
 **Prompt:** [P0-1](development/prompts/P0-1-baseline-verification.md)  
