@@ -11,7 +11,7 @@ Repository: `scoutman57/ModelSync` (`main`). The README, changelog, CLI, catalog
 - [x] Standalone Python CLI and dotfile wrapper run on owner's Mac.
 - [x] Catalog and Ollama connectivity, status, dry-run, actual write and repeat no-op confirmed by owner.
 - [x] Backup path reported by successful live sync.
-- [ ] Independently execute repository tests, verify backup purge/restore with fixtures and inspect Git/tag status (P0-1).
+- [x] Independently execute repository tests, verify backup purge/restore with fixtures and inspect Git/tag status (P0-1).
 - [ ] Verify approved baseline hardening (P0-3).
 - [ ] Independently verify extra-model inference and agent tool compatibility (manual smoke test, separate authorization).
 
@@ -35,24 +35,24 @@ Each release requires accepted tasks, passing tests, updated README/CHANGELOG/RO
 
 ### P0-1 — Verify and freeze v0.1.0 baseline (0.1.x)
 
-**Status:** TODO  
+**Status:** COMPLETE — REVIEW PENDING\
 **Dependency:** None  
 **Scope:** Verification only; do not modify production code. Identify defects for P0-2.  
 **Prompt:** [P0-1](development/prompts/P0-1-baseline-verification.md)  
 **Report:** `development/reports/P0-1-completion-report.md`
 
-- [ ] Read repository README, CHANGELOG, ROADMAP, pyproject, catalog, Ollama client, CLI, backups, config and tests. Record HEAD, branch, tag availability, clean/dirty state and version.
-- [ ] Run existing unittest suite; verify CLI help, version and status using temporary fixtures. Inspect whether documented purge/restore behavior is covered (including dry-run, corrupt catalog, symlinks, restore rollback and retain count).
-- [ ] Record the owner’s observed live sync: 32 entries, 19 managed Ollama, 13 native OpenAI, 28 visible, 4 hidden; first run updated 18, second dry-run reported zero updates. Do not run a live write or purge to reproduce it.
-- [ ] Inspect shell integration; identify whether it needs installation on PATH or owner’s PYTHONPATH wrapper. Confirm repository ignores build outputs, model weights, credentials, catalogs and backups.
-- [ ] Create a baseline gap list, including model routing and agent tool support as unverified; note that the existing catalog maps Ollama tools to supports_search_tool, which is not established as equivalent.
+- [x] Read repository README, CHANGELOG, ROADMAP, pyproject, catalog, Ollama client, CLI, backups, config and tests. Record HEAD, branch, tag availability, clean/dirty state and version.
+- [x] Run existing unittest suite; verify CLI help, version and status using temporary fixtures. Inspect whether documented purge/restore behavior is covered (including dry-run, corrupt catalog, symlinks, restore rollback and retain count).
+- [x] Record the owner’s observed live sync: 32 entries, 19 managed Ollama, 13 native OpenAI, 28 visible, 4 hidden; first run updated 18, second dry-run reported zero updates. Do not run a live write or purge to reproduce it.
+- [x] Inspect shell integration; identify whether it needs installation on PATH or owner’s PYTHONPATH wrapper. Confirm repository ignores build outputs, model weights, credentials, catalogs and backups.
+- [x] Create a baseline gap list, including model routing and agent tool support as unverified; note that the existing catalog maps Ollama tools to supports_search_tool, which is not established as equivalent.
 
 **Acceptance gate**
 
-- [ ] Baseline evidence and commands/results recorded; tests actually run and failures reported.
-- [ ] No real catalog/model files changed.
-- [ ] Prior observed facts and newly verified facts clearly distinguished.
-- [ ] Completion report committed; owner review pending until explicitly accepted.
+- [x] Baseline evidence and commands/results recorded; tests actually run and failures reported.
+- [x] No real catalog/model files changed.
+- [x] Prior observed facts and newly verified facts clearly distinguished.
+- [x] Completion report committed; owner review pending until explicitly accepted.
 
 ### P0-2 — Design acquisition and synchronization architecture (0.2.0)
 
