@@ -1,0 +1,4 @@
+# Source from Bash or Zsh after installing ModelSync on PATH.
+function model-sync() {
+    command model-sync "$@"
+}
